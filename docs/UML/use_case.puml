@@ -1,0 +1,51 @@
+@startuml
+left to right direction
+
+actor "Utilisateur" as User
+actor "Utilisateur Niveau 1" as U1
+actor "Utilisateur Niveau 2" as U2
+
+U1 --|> User
+U2 --|> User
+
+rectangle "ImageLibraryProject" {
+  usecase "S'identifier\n(code utilisateur)" as Login
+  usecase "Consulter la bibliothèque" as Consult
+  usecase "Afficher une image" as Display
+  usecase "Consulter les caractéristiques" as Info
+  usecase "Ajouter une image" as Add
+  usecase "Supprimer une image" as Delete
+  usecase "Modifier les caractéristiques" as Edit
+  usecase "Trier la bibliothèque" as Sort
+  usecase "Filtrer les images" as Filter
+  usecase "Sauvegarder la bibliothèque" as Save
+  usecase "Charger une bibliothèque" as Load
+  usecase "Traiter une image" as Process
+  usecase "Calculer l'histogramme" as Hist
+  usecase "Appliquer un filtre" as Convolution
+  usecase "Détecter les contours" as Edge
+}
+
+User --> Login
+
+U1 --> Consult
+U1 --> Display
+U1 --> Info
+U1 --> Add
+U1 --> Delete
+U1 --> Edit
+U1 --> Sort
+U1 --> Filter
+U1 --> Save
+U1 --> Load
+U1 --> Process
+
+U2 --> Consult
+U2 --> Display
+U2 --> Info
+
+Hist ..> Process : <<extend>>
+Convolution ..> Process : <<extend>>
+Edge ..> Process : <<extend>>
+
+@enduml

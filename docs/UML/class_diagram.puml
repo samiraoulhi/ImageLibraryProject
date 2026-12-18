@@ -1,0 +1,116 @@
+@startuml
+
+skinparam classAttributeIconSize 0
+left to right direction
+
+' =========================
+' CLASSE IMAGE
+' =========================
+class Image {
+    - cheminFichier : string
+    - matrice : cv::Mat
+    + charger() : bool
+    + afficher() : void
+}
+
+' =========================
+' DESCRIPTEUR DE L'IMAGE
+' =========================
+class DescripteurImage {
+    - source : string
+    - titre : string
+    - numero : int
+    - cout : double
+    - acces : char
+    - caracteristiqueXXX : string
+
+    + getNumero() : int
+    + getCout() : double
+    + getAcces() : char
+    + modifier() : void
+}
+
+' =========================
+' LISTE CHAINEE
+' =========================
+class Noeud {
+    - descripteur : DescripteurImage
+    - suivant : Noeud*
+}
+
+' =========================
+' BIBLIOTHEQUE
+' =========================
+class Bibliotheque {
+    - tete : Noeud*
+
+    + ajouterImage() : void
+    + supprimerImage() : void
+    + modifierImage() : void
+    + rechercherImage() : Noeud*
+    + trierParCout() : void
+    + filtrerParCout() : void
+    + sauvegarder() : bool
+    + charger() : bool
+}
+
+' =========================
+' UTILISATEUR
+' =========================
+class Utilisateur {
+    - code : string
+    - niveau : int
+
+    + identifier() : bool
+    + verifierDroits() : bool
+}
+
+' =========================
+' TRAITEMENT D'IMAGE
+' =========================
+abstract class TraitementImage {
+    + appliquer(image : cv::Mat) : cv::Mat
+}
+
+class Histogramme {
+    + appliquer(image : cv::Mat) : cv::Mat
+}
+
+class FiltreConvolution {
+    - noyau : cv::Mat
+    + appliquer(image : cv::Mat) : cv::Mat
+}
+
+class DetectionContours {
+    + appliquer(image : cv::Mat) : cv::Mat
+}
+
+' =========================
+' INTERFACE GRAPHIQUE
+' =========================
+class InterfaceQt {
+    + afficherBibliotheque() : void
+    + afficherImage() : void
+    + connecterActions() : void
+    + actualiserInterface() : void
+}
+
+' =========================
+' RELATIONS
+' =========================
+
+Bibliotheque "1" *-- "0..*" Noeud : contient
+
+Noeud "1" *-- "1" DescripteurImage : contient
+
+DescripteurImage "1" --> "1" Image : référence le fichier
+
+TraitementImage <|-- Histogramme
+TraitementImage <|-- FiltreConvolution
+TraitementImage <|-- DetectionContours
+
+InterfaceQt --> Bibliotheque : utilise
+InterfaceQt --> Utilisateur : identifie
+InterfaceQt --> TraitementImage : demande traitement
+
+@enduml
