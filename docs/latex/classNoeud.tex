@@ -1,0 +1,110 @@
+\doxysection{Noeud Class Reference}
+\hypertarget{classNoeud}{}\label{classNoeud}\index{Noeud@{Noeud}}
+
+
+Représente un élément de la liste chaînée de la bibliothèque.  
+
+
+
+
+{\ttfamily \#include $<$Noeud.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classNoeud_ac6f27a7f4cf8b07c619b4238b7b2eb41}{Noeud}} (const \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} \&descripteur)
+\begin{DoxyCompactList}\small\item\em Construit un nœud à partir d\textquotesingle{}un descripteur d\textquotesingle{}image. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} \& \mbox{\hyperlink{classNoeud_a6301879be7267be65b9ee85fd638d809}{get\+Descripteur}} ()
+\begin{DoxyCompactList}\small\item\em Retourne une référence modifiable vers le descripteur. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} \& \mbox{\hyperlink{classNoeud_a731a77c0d7310b732417c3553f5a52e3}{get\+Descripteur}} () const
+\begin{DoxyCompactList}\small\item\em Retourne une référence constante vers le descripteur. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNoeud}{Noeud}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classNoeud_a48b4a7f041c1b72c21e277cd9f654d74}{get\+Suivant}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le pointeur vers le nœud suivant. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classNoeud_ade1719568d9b8e056f547efeb4f1bda8}{definir\+Suivant}} (\mbox{\hyperlink{classNoeud}{Noeud}} \texorpdfstring{$\ast$}{*}nouveau\+Suivant)
+\begin{DoxyCompactList}\small\item\em Définit le nœud suivant dans la liste chaînée. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Représente un élément de la liste chaînée de la bibliothèque. 
+
+Chaque nœud contient le descripteur d\textquotesingle{}une image et un pointeur vers le nœud suivant. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classNoeud_ac6f27a7f4cf8b07c619b4238b7b2eb41}\label{classNoeud_ac6f27a7f4cf8b07c619b4238b7b2eb41} 
+\index{Noeud@{Noeud}!Noeud@{Noeud}}
+\index{Noeud@{Noeud}!Noeud@{Noeud}}
+\doxysubsubsection{\texorpdfstring{Noeud()}{Noeud()}}
+{\footnotesize\ttfamily Noeud\+::\+Noeud (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} \&}]{descripteur }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Construit un nœud à partir d\textquotesingle{}un descripteur d\textquotesingle{}image. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em descripteur} & Descripteur de l\textquotesingle{}image à stocker. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classNoeud_ade1719568d9b8e056f547efeb4f1bda8}\label{classNoeud_ade1719568d9b8e056f547efeb4f1bda8} 
+\index{Noeud@{Noeud}!definirSuivant@{definirSuivant}}
+\index{definirSuivant@{definirSuivant}!Noeud@{Noeud}}
+\doxysubsubsection{\texorpdfstring{definirSuivant()}{definirSuivant()}}
+{\footnotesize\ttfamily void Noeud\+::definir\+Suivant (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classNoeud}{Noeud}} \texorpdfstring{$\ast$}{*}}]{nouveau\+Suivant }\end{DoxyParamCaption})}
+
+
+
+Définit le nœud suivant dans la liste chaînée. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nouveau\+Suivant} & Pointeur vers le nouveau nœud suivant. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classNoeud_a6301879be7267be65b9ee85fd638d809}\label{classNoeud_a6301879be7267be65b9ee85fd638d809} 
+\index{Noeud@{Noeud}!getDescripteur@{getDescripteur}}
+\index{getDescripteur@{getDescripteur}!Noeud@{Noeud}}
+\doxysubsubsection{\texorpdfstring{getDescripteur()}{getDescripteur()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} \& Noeud\+::get\+Descripteur (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Retourne une référence modifiable vers le descripteur. 
+
+\begin{DoxyReturn}{Returns}
+Référence vers le descripteur de l\textquotesingle{}image. 
+\end{DoxyReturn}
+\Hypertarget{classNoeud_a731a77c0d7310b732417c3553f5a52e3}\label{classNoeud_a731a77c0d7310b732417c3553f5a52e3} 
+\index{Noeud@{Noeud}!getDescripteur@{getDescripteur}}
+\index{getDescripteur@{getDescripteur}!Noeud@{Noeud}}
+\doxysubsubsection{\texorpdfstring{getDescripteur()}{getDescripteur()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} \& Noeud\+::get\+Descripteur (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne une référence constante vers le descripteur. 
+
+\begin{DoxyReturn}{Returns}
+Référence constante vers le descripteur de l\textquotesingle{}image. 
+\end{DoxyReturn}
+\Hypertarget{classNoeud_a48b4a7f041c1b72c21e277cd9f654d74}\label{classNoeud_a48b4a7f041c1b72c21e277cd9f654d74} 
+\index{Noeud@{Noeud}!getSuivant@{getSuivant}}
+\index{getSuivant@{getSuivant}!Noeud@{Noeud}}
+\doxysubsubsection{\texorpdfstring{getSuivant()}{getSuivant()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNoeud}{Noeud}} \texorpdfstring{$\ast$}{*} Noeud\+::get\+Suivant (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le pointeur vers le nœud suivant. 
+
+\begin{DoxyReturn}{Returns}
+Pointeur vers le nœud suivant, ou nullptr si aucun. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/library/Noeud.\+h\item 
+src/library/Noeud.\+cpp\end{DoxyCompactItemize}

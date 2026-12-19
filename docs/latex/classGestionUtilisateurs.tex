@@ -1,0 +1,123 @@
+\doxysection{Gestion\+Utilisateurs Class Reference}
+\hypertarget{classGestionUtilisateurs}{}\label{classGestionUtilisateurs}\index{GestionUtilisateurs@{GestionUtilisateurs}}
+
+
+Gère les utilisateurs de l\textquotesingle{}application.  
+
+
+
+
+{\ttfamily \#include $<$Gestion\+Utilisateurs.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classGestionUtilisateurs_a046fd156df6f0981ce35a19f7898a473}{charger\+Utilisateurs}} (const std\+::string \&nom\+Fichier)
+\begin{DoxyCompactList}\small\item\em Charge les utilisateurs depuis un fichier. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classGestionUtilisateurs_a4390331e220b912a9e843653df7a3bd2}{ajouter\+Utilisateur}} (const \mbox{\hyperlink{classUtilisateur}{Utilisateur}} \&utilisateur)
+\begin{DoxyCompactList}\small\item\em Ajoute un nouvel utilisateur. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classUtilisateur}{Utilisateur}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classGestionUtilisateurs_a1682bfc4913d2eff901784f2d27ac0f7}{rechercher\+Utilisateur}} (const std\+::string \&code)
+\begin{DoxyCompactList}\small\item\em Recherche un utilisateur à partir de son code. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classUtilisateur}{Utilisateur}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classGestionUtilisateurs_acc20a04136fffd1a511059291cf35a28}{authentifier}} (const std\+::string \&code)
+\begin{DoxyCompactList}\small\item\em Authentifie un utilisateur à partir de son code. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classGestionUtilisateurs_a94681d7d3593a879d6e8b74afafd353d}{nombre\+Utilisateurs}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le nombre d\textquotesingle{}utilisateurs enregistrés. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Gère les utilisateurs de l\textquotesingle{}application. 
+
+Cette classe permet de charger, ajouter, rechercher et authentifier les utilisateurs à partir de leurs codes d\textquotesingle{}identification. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classGestionUtilisateurs_a4390331e220b912a9e843653df7a3bd2}\label{classGestionUtilisateurs_a4390331e220b912a9e843653df7a3bd2} 
+\index{GestionUtilisateurs@{GestionUtilisateurs}!ajouterUtilisateur@{ajouterUtilisateur}}
+\index{ajouterUtilisateur@{ajouterUtilisateur}!GestionUtilisateurs@{GestionUtilisateurs}}
+\doxysubsubsection{\texorpdfstring{ajouterUtilisateur()}{ajouterUtilisateur()}}
+{\footnotesize\ttfamily bool Gestion\+Utilisateurs\+::ajouter\+Utilisateur (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classUtilisateur}{Utilisateur}} \&}]{utilisateur }\end{DoxyParamCaption})}
+
+
+
+Ajoute un nouvel utilisateur. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em utilisateur} & \doxylink{classUtilisateur}{Utilisateur} à ajouter. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si l\textquotesingle{}ajout réussit, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classGestionUtilisateurs_acc20a04136fffd1a511059291cf35a28}\label{classGestionUtilisateurs_acc20a04136fffd1a511059291cf35a28} 
+\index{GestionUtilisateurs@{GestionUtilisateurs}!authentifier@{authentifier}}
+\index{authentifier@{authentifier}!GestionUtilisateurs@{GestionUtilisateurs}}
+\doxysubsubsection{\texorpdfstring{authentifier()}{authentifier()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUtilisateur}{Utilisateur}} \texorpdfstring{$\ast$}{*} Gestion\+Utilisateurs\+::authentifier (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{code }\end{DoxyParamCaption})}
+
+
+
+Authentifie un utilisateur à partir de son code. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em code} & Code d\textquotesingle{}identification saisi. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Pointeur vers l\textquotesingle{}utilisateur authentifié, ou nullptr si absent. 
+\end{DoxyReturn}
+\Hypertarget{classGestionUtilisateurs_a046fd156df6f0981ce35a19f7898a473}\label{classGestionUtilisateurs_a046fd156df6f0981ce35a19f7898a473} 
+\index{GestionUtilisateurs@{GestionUtilisateurs}!chargerUtilisateurs@{chargerUtilisateurs}}
+\index{chargerUtilisateurs@{chargerUtilisateurs}!GestionUtilisateurs@{GestionUtilisateurs}}
+\doxysubsubsection{\texorpdfstring{chargerUtilisateurs()}{chargerUtilisateurs()}}
+{\footnotesize\ttfamily bool Gestion\+Utilisateurs\+::charger\+Utilisateurs (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{nom\+Fichier }\end{DoxyParamCaption})}
+
+
+
+Charge les utilisateurs depuis un fichier. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nom\+Fichier} & Chemin du fichier contenant les utilisateurs. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si le chargement réussit, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classGestionUtilisateurs_a94681d7d3593a879d6e8b74afafd353d}\label{classGestionUtilisateurs_a94681d7d3593a879d6e8b74afafd353d} 
+\index{GestionUtilisateurs@{GestionUtilisateurs}!nombreUtilisateurs@{nombreUtilisateurs}}
+\index{nombreUtilisateurs@{nombreUtilisateurs}!GestionUtilisateurs@{GestionUtilisateurs}}
+\doxysubsubsection{\texorpdfstring{nombreUtilisateurs()}{nombreUtilisateurs()}}
+{\footnotesize\ttfamily int Gestion\+Utilisateurs\+::nombre\+Utilisateurs (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le nombre d\textquotesingle{}utilisateurs enregistrés. 
+
+\begin{DoxyReturn}{Returns}
+Nombre total d\textquotesingle{}utilisateurs. 
+\end{DoxyReturn}
+\Hypertarget{classGestionUtilisateurs_a1682bfc4913d2eff901784f2d27ac0f7}\label{classGestionUtilisateurs_a1682bfc4913d2eff901784f2d27ac0f7} 
+\index{GestionUtilisateurs@{GestionUtilisateurs}!rechercherUtilisateur@{rechercherUtilisateur}}
+\index{rechercherUtilisateur@{rechercherUtilisateur}!GestionUtilisateurs@{GestionUtilisateurs}}
+\doxysubsubsection{\texorpdfstring{rechercherUtilisateur()}{rechercherUtilisateur()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUtilisateur}{Utilisateur}} \texorpdfstring{$\ast$}{*} Gestion\+Utilisateurs\+::rechercher\+Utilisateur (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{code }\end{DoxyParamCaption})}
+
+
+
+Recherche un utilisateur à partir de son code. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em code} & Code d\textquotesingle{}identification recherché. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Pointeur vers l\textquotesingle{}utilisateur trouvé, ou nullptr si absent. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/users/Gestion\+Utilisateurs.\+h\item 
+src/users/Gestion\+Utilisateurs.\+cpp\end{DoxyCompactItemize}

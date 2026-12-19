@@ -1,0 +1,233 @@
+\doxysection{Descripteur\+Image Class Reference}
+\hypertarget{classDescripteurImage}{}\label{classDescripteurImage}\index{DescripteurImage@{DescripteurImage}}
+
+
+Représente les métadonnées associées à une image.  
+
+
+
+
+{\ttfamily \#include $<$Descripteur\+Image.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classDescripteurImage_aa9ad7cc5aaa0370fee30472b1ed4844f}\label{classDescripteurImage_aa9ad7cc5aaa0370fee30472b1ed4844f} 
+{\bfseries Descripteur\+Image} ()
+\begin{DoxyCompactList}\small\item\em Constructeur par défaut. Initialise un descripteur avec des valeurs par défaut. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classDescripteurImage_a272467f08b17ca9608a12251a77a353d}{Descripteur\+Image}} (const std\+::string \&source, const std\+::string \&titre, int numero, double cout, char acces, const std\+::string \&caracteristique)
+\begin{DoxyCompactList}\small\item\em Constructeur classique. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classDescripteurImage_a27e957208138ad46b22f7220b3781d3a}{Descripteur\+Image}} (const std\+::string \&source, const std\+::string \&titre, int numero, double cout, char acces, const std\+::string \&caracteristique, const std\+::string \&chemin\+Image)
+\begin{DoxyCompactList}\small\item\em Constructeur avec chemin du fichier image. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classDescripteurImage_a2a5da3ee403ba859ab89711ed38ff2a9}{get\+Source}} () const
+\begin{DoxyCompactList}\small\item\em Retourne la source de l\textquotesingle{}image. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classDescripteurImage_a2b4b042cfbae29877818fc2d19898095}{get\+Titre}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le titre de l\textquotesingle{}image. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classDescripteurImage_a89878879f77248c31b3e0f2df593bb33}{get\+Numero}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le numéro de l\textquotesingle{}image. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classDescripteurImage_a886be3da873a3c7311155e562738d7cf}{get\+Cout}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le coût de l\textquotesingle{}image. \end{DoxyCompactList}\item 
+char \mbox{\hyperlink{classDescripteurImage_acbbdd47d4b0b06ad5b0d928227af2605}{get\+Acces}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le droit d\textquotesingle{}accès de l\textquotesingle{}image. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classDescripteurImage_a605e680184b72227831d9b9f7a8cd912}{get\+Caracteristique}} () const
+\begin{DoxyCompactList}\small\item\em Retourne la caractéristique de l\textquotesingle{}image. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classDescripteurImage_a7921e44b7e14057e4100fecfc5cb9f1d}{get\+Chemin\+Image}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le chemin du fichier image. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDescripteurImage_a65b182c2b1823c4f87e2cdf4c7a991a9}{modifier}} (const std\+::string \&nouveau\+Titre, double nouveau\+Cout, char nouvel\+Acces, const std\+::string \&nouvelle\+Caracteristique)
+\begin{DoxyCompactList}\small\item\em Modifie certaines informations du descripteur. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classDescripteurImage_a50eac91191688620ec8e70f09147d262}{est\+Valide}} () const
+\begin{DoxyCompactList}\small\item\em Vérifie la validité du descripteur. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Représente les métadonnées associées à une image. 
+
+Contient les informations descriptives d\textquotesingle{}une image \+: source, titre, numéro, coût, droits d\textquotesingle{}accès, caractéristique et chemin du fichier image. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classDescripteurImage_a272467f08b17ca9608a12251a77a353d}\label{classDescripteurImage_a272467f08b17ca9608a12251a77a353d} 
+\index{DescripteurImage@{DescripteurImage}!DescripteurImage@{DescripteurImage}}
+\index{DescripteurImage@{DescripteurImage}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{DescripteurImage()}{DescripteurImage()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Descripteur\+Image\+::\+Descripteur\+Image (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{source,  }\item[{const std\+::string \&}]{titre,  }\item[{int}]{numero,  }\item[{double}]{cout,  }\item[{char}]{acces,  }\item[{const std\+::string \&}]{caracteristique }\end{DoxyParamCaption})}
+
+
+
+Constructeur classique. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em source} & Source de l\textquotesingle{}image. \\
+\hline
+{\em titre} & Titre de l\textquotesingle{}image. \\
+\hline
+{\em numero} & Numéro unique de l\textquotesingle{}image. \\
+\hline
+{\em cout} & Coût de l\textquotesingle{}image. \\
+\hline
+{\em acces} & Droit d\textquotesingle{}accès (L ou R). \\
+\hline
+{\em caracteristique} & Caractéristique descriptive. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classDescripteurImage_a27e957208138ad46b22f7220b3781d3a}\label{classDescripteurImage_a27e957208138ad46b22f7220b3781d3a} 
+\index{DescripteurImage@{DescripteurImage}!DescripteurImage@{DescripteurImage}}
+\index{DescripteurImage@{DescripteurImage}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{DescripteurImage()}{DescripteurImage()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Descripteur\+Image\+::\+Descripteur\+Image (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{source,  }\item[{const std\+::string \&}]{titre,  }\item[{int}]{numero,  }\item[{double}]{cout,  }\item[{char}]{acces,  }\item[{const std\+::string \&}]{caracteristique,  }\item[{const std\+::string \&}]{chemin\+Image }\end{DoxyParamCaption})}
+
+
+
+Constructeur avec chemin du fichier image. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em source} & Source de l\textquotesingle{}image. \\
+\hline
+{\em titre} & Titre de l\textquotesingle{}image. \\
+\hline
+{\em numero} & Numéro unique de l\textquotesingle{}image. \\
+\hline
+{\em cout} & Coût de l\textquotesingle{}image. \\
+\hline
+{\em acces} & Droit d\textquotesingle{}accès (L ou R). \\
+\hline
+{\em caracteristique} & Caractéristique descriptive. \\
+\hline
+{\em chemin\+Image} & Chemin du fichier image sur le disque. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classDescripteurImage_a50eac91191688620ec8e70f09147d262}\label{classDescripteurImage_a50eac91191688620ec8e70f09147d262} 
+\index{DescripteurImage@{DescripteurImage}!estValide@{estValide}}
+\index{estValide@{estValide}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{estValide()}{estValide()}}
+{\footnotesize\ttfamily bool Descripteur\+Image\+::est\+Valide (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Vérifie la validité du descripteur. 
+
+\begin{DoxyReturn}{Returns}
+true si les informations sont valides, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classDescripteurImage_acbbdd47d4b0b06ad5b0d928227af2605}\label{classDescripteurImage_acbbdd47d4b0b06ad5b0d928227af2605} 
+\index{DescripteurImage@{DescripteurImage}!getAcces@{getAcces}}
+\index{getAcces@{getAcces}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{getAcces()}{getAcces()}}
+{\footnotesize\ttfamily char Descripteur\+Image\+::get\+Acces (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le droit d\textquotesingle{}accès de l\textquotesingle{}image. 
+
+\begin{DoxyReturn}{Returns}
+\textquotesingle{}L\textquotesingle{} pour libre ou \textquotesingle{}R\textquotesingle{} pour restreint. 
+\end{DoxyReturn}
+\Hypertarget{classDescripteurImage_a605e680184b72227831d9b9f7a8cd912}\label{classDescripteurImage_a605e680184b72227831d9b9f7a8cd912} 
+\index{DescripteurImage@{DescripteurImage}!getCaracteristique@{getCaracteristique}}
+\index{getCaracteristique@{getCaracteristique}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{getCaracteristique()}{getCaracteristique()}}
+{\footnotesize\ttfamily std\+::string Descripteur\+Image\+::get\+Caracteristique (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne la caractéristique de l\textquotesingle{}image. 
+
+\begin{DoxyReturn}{Returns}
+Caractéristique descriptive. 
+\end{DoxyReturn}
+\Hypertarget{classDescripteurImage_a7921e44b7e14057e4100fecfc5cb9f1d}\label{classDescripteurImage_a7921e44b7e14057e4100fecfc5cb9f1d} 
+\index{DescripteurImage@{DescripteurImage}!getCheminImage@{getCheminImage}}
+\index{getCheminImage@{getCheminImage}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{getCheminImage()}{getCheminImage()}}
+{\footnotesize\ttfamily std\+::string Descripteur\+Image\+::get\+Chemin\+Image (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le chemin du fichier image. 
+
+\begin{DoxyReturn}{Returns}
+Chemin du fichier image. 
+\end{DoxyReturn}
+\Hypertarget{classDescripteurImage_a886be3da873a3c7311155e562738d7cf}\label{classDescripteurImage_a886be3da873a3c7311155e562738d7cf} 
+\index{DescripteurImage@{DescripteurImage}!getCout@{getCout}}
+\index{getCout@{getCout}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{getCout()}{getCout()}}
+{\footnotesize\ttfamily double Descripteur\+Image\+::get\+Cout (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le coût de l\textquotesingle{}image. 
+
+\begin{DoxyReturn}{Returns}
+Coût de l\textquotesingle{}image. 
+\end{DoxyReturn}
+\Hypertarget{classDescripteurImage_a89878879f77248c31b3e0f2df593bb33}\label{classDescripteurImage_a89878879f77248c31b3e0f2df593bb33} 
+\index{DescripteurImage@{DescripteurImage}!getNumero@{getNumero}}
+\index{getNumero@{getNumero}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{getNumero()}{getNumero()}}
+{\footnotesize\ttfamily int Descripteur\+Image\+::get\+Numero (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le numéro de l\textquotesingle{}image. 
+
+\begin{DoxyReturn}{Returns}
+Numéro unique de l\textquotesingle{}image. 
+\end{DoxyReturn}
+\Hypertarget{classDescripteurImage_a2a5da3ee403ba859ab89711ed38ff2a9}\label{classDescripteurImage_a2a5da3ee403ba859ab89711ed38ff2a9} 
+\index{DescripteurImage@{DescripteurImage}!getSource@{getSource}}
+\index{getSource@{getSource}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{getSource()}{getSource()}}
+{\footnotesize\ttfamily std\+::string Descripteur\+Image\+::get\+Source (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne la source de l\textquotesingle{}image. 
+
+\begin{DoxyReturn}{Returns}
+Source de l\textquotesingle{}image. 
+\end{DoxyReturn}
+\Hypertarget{classDescripteurImage_a2b4b042cfbae29877818fc2d19898095}\label{classDescripteurImage_a2b4b042cfbae29877818fc2d19898095} 
+\index{DescripteurImage@{DescripteurImage}!getTitre@{getTitre}}
+\index{getTitre@{getTitre}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{getTitre()}{getTitre()}}
+{\footnotesize\ttfamily std\+::string Descripteur\+Image\+::get\+Titre (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le titre de l\textquotesingle{}image. 
+
+\begin{DoxyReturn}{Returns}
+Titre de l\textquotesingle{}image. 
+\end{DoxyReturn}
+\Hypertarget{classDescripteurImage_a65b182c2b1823c4f87e2cdf4c7a991a9}\label{classDescripteurImage_a65b182c2b1823c4f87e2cdf4c7a991a9} 
+\index{DescripteurImage@{DescripteurImage}!modifier@{modifier}}
+\index{modifier@{modifier}!DescripteurImage@{DescripteurImage}}
+\doxysubsubsection{\texorpdfstring{modifier()}{modifier()}}
+{\footnotesize\ttfamily void Descripteur\+Image\+::modifier (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{nouveau\+Titre,  }\item[{double}]{nouveau\+Cout,  }\item[{char}]{nouvel\+Acces,  }\item[{const std\+::string \&}]{nouvelle\+Caracteristique }\end{DoxyParamCaption})}
+
+
+
+Modifie certaines informations du descripteur. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nouveau\+Titre} & Nouveau titre. \\
+\hline
+{\em nouveau\+Cout} & Nouveau coût. \\
+\hline
+{\em nouvel\+Acces} & Nouveau droit d\textquotesingle{}accès. \\
+\hline
+{\em nouvelle\+Caracteristique} & Nouvelle caractéristique. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/library/Descripteur\+Image.\+h\item 
+src/library/Descripteur\+Image.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,40 @@
+\doxysection{Image.\+h}
+\hypertarget{class_01image_2Image_8h_source}{}\label{class_01image_2Image_8h_source}\index{class image/Image.h@{class image/Image.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ IMAGE\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ IMAGE\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <opencv2/opencv.hpp>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00015\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classImage}{Image}}\ \{}
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{classImage_a58edd1c45b4faeb5f789b0d036d02313}{Image}}();}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classImage_a58edd1c45b4faeb5f789b0d036d02313}{Image}}(\textcolor{keyword}{const}\ std::string\&\ cheminFichier);}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classImage_ab5f101731c851ebd581d14963e811a27}{charger}}();}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classImage_ab5f101731c851ebd581d14963e811a27}{charger}}(\textcolor{keyword}{const}\ std::string\&\ cheminFichier);}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classImage_a5054efd59e01ba1de7ebd88bdc46a65f}{afficher}}(\textcolor{keyword}{const}\ std::string\&\ titreFenetre\ =\ \textcolor{stringliteral}{"{}Image"{}})\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keyword}{const}\ cv::Mat\&\ \mbox{\hyperlink{classImage_abbb3ce86d250c83237df88515054614b}{getMatrice}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classImage_a1d0465dc6c6654900f4412e24907c18d}{setMatrice}}(\textcolor{keyword}{const}\ cv::Mat\&\ matrice);}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classImage_a8e1ef3460772d43fce96877771f5f383}{getCheminFichier}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classImage_a108ba483538eec3fb147a815b9c3572d}{setCheminFichier}}(\textcolor{keyword}{const}\ std::string\&\ cheminFichier);}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00072\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classImage_adf18f6823b1133d39a0471e57c2ca86a}{estChargee}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00074\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00075\ \ \ \ \ std::string\ cheminFichier;\ }
+\DoxyCodeLine{00076\ \ \ \ \ cv::Mat\ matrice;\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00077\ \};}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00079\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ IMAGE\_H}}
+
+\end{DoxyCode}

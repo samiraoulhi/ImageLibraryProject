@@ -1,0 +1,43 @@
+\doxysection{Utilisateur.\+h}
+\hypertarget{Utilisateur_8h_source}{}\label{Utilisateur_8h_source}\index{include/users/Utilisateur.h@{include/users/Utilisateur.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ UTILISATEUR\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ UTILISATEUR\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{enum\ class}\ NiveauAcces\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ INCONNU,\ \ }
+\DoxyCodeLine{00012\ \ \ \ \ NIVEAU\_1,\ }
+\DoxyCodeLine{00013\ \ \ \ \ NIVEAU\_2\ \ }
+\DoxyCodeLine{00014\ \};}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classUtilisateur}{Utilisateur}}\ \{}
+\DoxyCodeLine{00024\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00025\ \ \ \ \ std::string\ code;\ \ \ \ \ \ }
+\DoxyCodeLine{00026\ \ \ \ \ NiveauAcces\ niveau;\ \ \ \ }
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00033\ \ \ \ \ \mbox{\hyperlink{classUtilisateur_ae76433a6d353c5f5ad0c6a6af64022ad}{Utilisateur}}();}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00040\ \ \ \ \ \mbox{\hyperlink{classUtilisateur_ae76433a6d353c5f5ad0c6a6af64022ad}{Utilisateur}}(\textcolor{keyword}{const}\ std::string\&\ code,\ NiveauAcces\ niveau);}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classUtilisateur_a0acbcee6fa0b2358e13a0c0e0943e88a}{verifierFormatCode}}(\textcolor{keyword}{const}\ std::string\&\ code);}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classUtilisateur_afb0efd398fbea5131e6df69d2ae8eeaa}{identifier}}(\textcolor{keyword}{const}\ std::string\&\ codeSaisi);}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classUtilisateur_aee7a27a51457ed265349286bde1acb08}{verifierDroits}}(\textcolor{keyword}{const}\ std::string\&\ action)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classUtilisateur_a7ad113a97f70b28df489b4a132cf85e2}{peutConsulterImage}}(\textcolor{keywordtype}{char}\ accesImage)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00074\ \ \ \ \ std::string\ \mbox{\hyperlink{classUtilisateur_aadb2073883a7e23aad7d2f7e30511361}{getCode}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00080\ \ \ \ \ NiveauAcces\ \mbox{\hyperlink{classUtilisateur_a3e93754980c7727debaf503c426a5ed2}{getNiveau}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classUtilisateur_a1c1dbed251892751fa2c235b0d361d5b}{definirNiveau}}(NiveauAcces\ nouveauNiveau);}
+\DoxyCodeLine{00087\ \};}
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00089\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

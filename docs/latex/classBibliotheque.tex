@@ -1,0 +1,228 @@
+\doxysection{Bibliotheque Class Reference}
+\hypertarget{classBibliotheque}{}\label{classBibliotheque}\index{Bibliotheque@{Bibliotheque}}
+
+
+Gère une bibliothèque d\textquotesingle{}images à l\textquotesingle{}aide d\textquotesingle{}une liste chaînée simple.  
+
+
+
+
+{\ttfamily \#include $<$Bibliotheque.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classBibliotheque_a2b1ff298331a04c425926881e5f5ea49}\label{classBibliotheque_a2b1ff298331a04c425926881e5f5ea49} 
+{\bfseries Bibliotheque} ()
+\begin{DoxyCompactList}\small\item\em Constructeur de la bibliothèque. Initialise une bibliothèque vide. \end{DoxyCompactList}\item 
+\Hypertarget{classBibliotheque_a2eef97e81c97147428f6676b16bf384e}\label{classBibliotheque_a2eef97e81c97147428f6676b16bf384e} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Bibliotheque} ()
+\begin{DoxyCompactList}\small\item\em Destructeur de la bibliothèque. Libère la mémoire occupée par les nœuds de la liste. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} $>$ \mbox{\hyperlink{classBibliotheque_a8a91e2c9fdc5edb4b6f00ba6ebb4fef7}{consulter\+Images}} (const \mbox{\hyperlink{classUtilisateur}{Utilisateur}} \&utilisateur) const
+\begin{DoxyCompactList}\small\item\em Retourne les images accessibles à un utilisateur. \end{DoxyCompactList}\item 
+\Hypertarget{classBibliotheque_a37e15343ee10e7623b802445ac37a249}\label{classBibliotheque_a37e15343ee10e7623b802445ac37a249} 
+{\bfseries Bibliotheque} (const \mbox{\hyperlink{classBibliotheque}{Bibliotheque}} \&)=delete
+\item 
+\Hypertarget{classBibliotheque_ad521146376795d33a8ad8d4c387ad0bb}\label{classBibliotheque_ad521146376795d33a8ad8d4c387ad0bb} 
+\mbox{\hyperlink{classBibliotheque}{Bibliotheque}} \& {\bfseries operator=} (const \mbox{\hyperlink{classBibliotheque}{Bibliotheque}} \&)=delete
+\item 
+bool \mbox{\hyperlink{classBibliotheque_a35663af808693aa641af3e6388a7670b}{ajouter\+Image}} (const \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} \&descripteur)
+\begin{DoxyCompactList}\small\item\em Ajoute une image à la bibliothèque. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNoeud}{Noeud}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classBibliotheque_af5c8f9a97572c1170867347fa1db2d39}{rechercher\+Image}} (int numero) const
+\begin{DoxyCompactList}\small\item\em Recherche une image à partir de son numéro. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classBibliotheque_a3f362b0f46834a882ffa82b07820b8c6}{supprimer\+Image}} (int numero)
+\begin{DoxyCompactList}\small\item\em Supprime une image de la bibliothèque. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classBibliotheque_ad61a49d40cce4a4103e8bfa19fea3fe5}{modifier\+Image}} (int numero, const std\+::string \&nouveau\+Titre, double nouveau\+Cout, char nouvel\+Acces, const std\+::string \&nouvelle\+Caracteristique)
+\begin{DoxyCompactList}\small\item\em Modifie les informations d\textquotesingle{}une image. \end{DoxyCompactList}\item 
+\Hypertarget{classBibliotheque_a7d98d3a25a33055164a8a10b15cf20c0}\label{classBibliotheque_a7d98d3a25a33055164a8a10b15cf20c0} 
+void {\bfseries trier\+Par\+Cout} ()
+\begin{DoxyCompactList}\small\item\em Trie les images par coût décroissant. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} $>$ \mbox{\hyperlink{classBibliotheque_ad2b7545048daa1c5e9ead5cb7a6dbc99}{filtrer\+Par\+Cout}} (double minimum, double maximum) const
+\begin{DoxyCompactList}\small\item\em Filtre les images selon un intervalle de coûts. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classBibliotheque_a3c44ff68ecb7ac1fdc63cdcc6dbdb76c}{sauvegarder}} (const std\+::string \&nom\+Fichier) const
+\begin{DoxyCompactList}\small\item\em Sauvegarde la bibliothèque dans un fichier. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classBibliotheque_a0b65e04ecc5047a34982ac6c54b931ef}{charger}} (const std\+::string \&nom\+Fichier)
+\begin{DoxyCompactList}\small\item\em Charge une bibliothèque depuis un fichier. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classBibliotheque_a1683c5b59eafc5dcce207d9bf73e9799}{nombre\+Images}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le nombre d\textquotesingle{}images dans la bibliothèque. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Gère une bibliothèque d\textquotesingle{}images à l\textquotesingle{}aide d\textquotesingle{}une liste chaînée simple. 
+
+Cette classe permet d\textquotesingle{}ajouter, supprimer, modifier, rechercher, trier, filtrer, sauvegarder et charger des images. Elle prend également en compte les droits d\textquotesingle{}accès des utilisateurs. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classBibliotheque_a35663af808693aa641af3e6388a7670b}\label{classBibliotheque_a35663af808693aa641af3e6388a7670b} 
+\index{Bibliotheque@{Bibliotheque}!ajouterImage@{ajouterImage}}
+\index{ajouterImage@{ajouterImage}!Bibliotheque@{Bibliotheque}}
+\doxysubsubsection{\texorpdfstring{ajouterImage()}{ajouterImage()}}
+{\footnotesize\ttfamily bool Bibliotheque\+::ajouter\+Image (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} \&}]{descripteur }\end{DoxyParamCaption})}
+
+
+
+Ajoute une image à la bibliothèque. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em descripteur} & Descripteur de l\textquotesingle{}image à ajouter. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si l\textquotesingle{}ajout réussit, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classBibliotheque_a0b65e04ecc5047a34982ac6c54b931ef}\label{classBibliotheque_a0b65e04ecc5047a34982ac6c54b931ef} 
+\index{Bibliotheque@{Bibliotheque}!charger@{charger}}
+\index{charger@{charger}!Bibliotheque@{Bibliotheque}}
+\doxysubsubsection{\texorpdfstring{charger()}{charger()}}
+{\footnotesize\ttfamily bool Bibliotheque\+::charger (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{nom\+Fichier }\end{DoxyParamCaption})}
+
+
+
+Charge une bibliothèque depuis un fichier. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nom\+Fichier} & Chemin du fichier à charger. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si le chargement réussit, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classBibliotheque_a8a91e2c9fdc5edb4b6f00ba6ebb4fef7}\label{classBibliotheque_a8a91e2c9fdc5edb4b6f00ba6ebb4fef7} 
+\index{Bibliotheque@{Bibliotheque}!consulterImages@{consulterImages}}
+\index{consulterImages@{consulterImages}!Bibliotheque@{Bibliotheque}}
+\doxysubsubsection{\texorpdfstring{consulterImages()}{consulterImages()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} $>$ Bibliotheque\+::consulter\+Images (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classUtilisateur}{Utilisateur}} \&}]{utilisateur }\end{DoxyParamCaption}) const}
+
+
+
+Retourne les images accessibles à un utilisateur. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em utilisateur} & \doxylink{classUtilisateur}{Utilisateur} dont les droits sont vérifiés. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Vecteur contenant les descripteurs des images accessibles. 
+\end{DoxyReturn}
+\Hypertarget{classBibliotheque_ad2b7545048daa1c5e9ead5cb7a6dbc99}\label{classBibliotheque_ad2b7545048daa1c5e9ead5cb7a6dbc99} 
+\index{Bibliotheque@{Bibliotheque}!filtrerParCout@{filtrerParCout}}
+\index{filtrerParCout@{filtrerParCout}!Bibliotheque@{Bibliotheque}}
+\doxysubsubsection{\texorpdfstring{filtrerParCout()}{filtrerParCout()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classDescripteurImage}{Descripteur\+Image}} $>$ Bibliotheque\+::filtrer\+Par\+Cout (\begin{DoxyParamCaption}\item[{double}]{minimum,  }\item[{double}]{maximum }\end{DoxyParamCaption}) const}
+
+
+
+Filtre les images selon un intervalle de coûts. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em minimum} & Coût minimal accepté. \\
+\hline
+{\em maximum} & Coût maximal accepté. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Vecteur contenant les images correspondant à l\textquotesingle{}intervalle. 
+\end{DoxyReturn}
+\Hypertarget{classBibliotheque_ad61a49d40cce4a4103e8bfa19fea3fe5}\label{classBibliotheque_ad61a49d40cce4a4103e8bfa19fea3fe5} 
+\index{Bibliotheque@{Bibliotheque}!modifierImage@{modifierImage}}
+\index{modifierImage@{modifierImage}!Bibliotheque@{Bibliotheque}}
+\doxysubsubsection{\texorpdfstring{modifierImage()}{modifierImage()}}
+{\footnotesize\ttfamily bool Bibliotheque\+::modifier\+Image (\begin{DoxyParamCaption}\item[{int}]{numero,  }\item[{const std\+::string \&}]{nouveau\+Titre,  }\item[{double}]{nouveau\+Cout,  }\item[{char}]{nouvel\+Acces,  }\item[{const std\+::string \&}]{nouvelle\+Caracteristique }\end{DoxyParamCaption})}
+
+
+
+Modifie les informations d\textquotesingle{}une image. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em numero} & Numéro de l\textquotesingle{}image à modifier. \\
+\hline
+{\em nouveau\+Titre} & Nouveau titre de l\textquotesingle{}image. \\
+\hline
+{\em nouveau\+Cout} & Nouveau coût de l\textquotesingle{}image. \\
+\hline
+{\em nouvel\+Acces} & Nouveau niveau d\textquotesingle{}accès (L ou R). \\
+\hline
+{\em nouvelle\+Caracteristique} & Nouvelle caractéristique de l\textquotesingle{}image. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si la modification réussit, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classBibliotheque_a1683c5b59eafc5dcce207d9bf73e9799}\label{classBibliotheque_a1683c5b59eafc5dcce207d9bf73e9799} 
+\index{Bibliotheque@{Bibliotheque}!nombreImages@{nombreImages}}
+\index{nombreImages@{nombreImages}!Bibliotheque@{Bibliotheque}}
+\doxysubsubsection{\texorpdfstring{nombreImages()}{nombreImages()}}
+{\footnotesize\ttfamily int Bibliotheque\+::nombre\+Images (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le nombre d\textquotesingle{}images dans la bibliothèque. 
+
+\begin{DoxyReturn}{Returns}
+Nombre total d\textquotesingle{}images. 
+\end{DoxyReturn}
+\Hypertarget{classBibliotheque_af5c8f9a97572c1170867347fa1db2d39}\label{classBibliotheque_af5c8f9a97572c1170867347fa1db2d39} 
+\index{Bibliotheque@{Bibliotheque}!rechercherImage@{rechercherImage}}
+\index{rechercherImage@{rechercherImage}!Bibliotheque@{Bibliotheque}}
+\doxysubsubsection{\texorpdfstring{rechercherImage()}{rechercherImage()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNoeud}{Noeud}} \texorpdfstring{$\ast$}{*} Bibliotheque\+::rechercher\+Image (\begin{DoxyParamCaption}\item[{int}]{numero }\end{DoxyParamCaption}) const}
+
+
+
+Recherche une image à partir de son numéro. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em numero} & Numéro unique de l\textquotesingle{}image recherchée. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Pointeur vers le nœud trouvé, ou nullptr si absent. 
+\end{DoxyReturn}
+\Hypertarget{classBibliotheque_a3c44ff68ecb7ac1fdc63cdcc6dbdb76c}\label{classBibliotheque_a3c44ff68ecb7ac1fdc63cdcc6dbdb76c} 
+\index{Bibliotheque@{Bibliotheque}!sauvegarder@{sauvegarder}}
+\index{sauvegarder@{sauvegarder}!Bibliotheque@{Bibliotheque}}
+\doxysubsubsection{\texorpdfstring{sauvegarder()}{sauvegarder()}}
+{\footnotesize\ttfamily bool Bibliotheque\+::sauvegarder (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{nom\+Fichier }\end{DoxyParamCaption}) const}
+
+
+
+Sauvegarde la bibliothèque dans un fichier. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nom\+Fichier} & Chemin du fichier de sauvegarde. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si la sauvegarde réussit, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classBibliotheque_a3f362b0f46834a882ffa82b07820b8c6}\label{classBibliotheque_a3f362b0f46834a882ffa82b07820b8c6} 
+\index{Bibliotheque@{Bibliotheque}!supprimerImage@{supprimerImage}}
+\index{supprimerImage@{supprimerImage}!Bibliotheque@{Bibliotheque}}
+\doxysubsubsection{\texorpdfstring{supprimerImage()}{supprimerImage()}}
+{\footnotesize\ttfamily bool Bibliotheque\+::supprimer\+Image (\begin{DoxyParamCaption}\item[{int}]{numero }\end{DoxyParamCaption})}
+
+
+
+Supprime une image de la bibliothèque. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em numero} & Numéro de l\textquotesingle{}image à supprimer. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si la suppression réussit, false sinon. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/library/Bibliotheque.\+h\item 
+src/library/Bibliotheque.\+cpp\end{DoxyCompactItemize}

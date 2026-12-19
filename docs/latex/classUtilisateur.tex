@@ -1,0 +1,183 @@
+\doxysection{Utilisateur Class Reference}
+\hypertarget{classUtilisateur}{}\label{classUtilisateur}\index{Utilisateur@{Utilisateur}}
+
+
+Représente un utilisateur de l\textquotesingle{}application.  
+
+
+
+
+{\ttfamily \#include $<$Utilisateur.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classUtilisateur_ae76433a6d353c5f5ad0c6a6af64022ad}\label{classUtilisateur_ae76433a6d353c5f5ad0c6a6af64022ad} 
+{\bfseries Utilisateur} ()
+\begin{DoxyCompactList}\small\item\em Constructeur par défaut. Initialise un utilisateur inconnu. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classUtilisateur_aec06a6b8eb918284828f2e44c7b1f85d}{Utilisateur}} (const std\+::string \&code, Niveau\+Acces niveau)
+\begin{DoxyCompactList}\small\item\em Constructeur avec paramètres. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classUtilisateur_afb0efd398fbea5131e6df69d2ae8eeaa}{identifier}} (const std\+::string \&code\+Saisi)
+\begin{DoxyCompactList}\small\item\em Identifie l\textquotesingle{}utilisateur à partir d\textquotesingle{}un code saisi. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classUtilisateur_aee7a27a51457ed265349286bde1acb08}{verifier\+Droits}} (const std\+::string \&action) const
+\begin{DoxyCompactList}\small\item\em Vérifie les droits de l\textquotesingle{}utilisateur sur une action. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classUtilisateur_a7ad113a97f70b28df489b4a132cf85e2}{peut\+Consulter\+Image}} (char acces\+Image) const
+\begin{DoxyCompactList}\small\item\em Vérifie si l\textquotesingle{}utilisateur peut consulter une image. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classUtilisateur_aadb2073883a7e23aad7d2f7e30511361}{get\+Code}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le code de l\textquotesingle{}utilisateur. \end{DoxyCompactList}\item 
+Niveau\+Acces \mbox{\hyperlink{classUtilisateur_a3e93754980c7727debaf503c426a5ed2}{get\+Niveau}} () const
+\begin{DoxyCompactList}\small\item\em Retourne le niveau d\textquotesingle{}accès de l\textquotesingle{}utilisateur. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUtilisateur_a1c1dbed251892751fa2c235b0d361d5b}{definir\+Niveau}} (Niveau\+Acces nouveau\+Niveau)
+\begin{DoxyCompactList}\small\item\em Modifie le niveau d\textquotesingle{}accès de l\textquotesingle{}utilisateur. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static bool \mbox{\hyperlink{classUtilisateur_a0acbcee6fa0b2358e13a0c0e0943e88a}{verifier\+Format\+Code}} (const std\+::string \&code)
+\begin{DoxyCompactList}\small\item\em Vérifie le format du code utilisateur. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Représente un utilisateur de l\textquotesingle{}application. 
+
+Cette classe permet d\textquotesingle{}identifier un utilisateur à partir de son code et de vérifier ses droits d\textquotesingle{}accès aux fonctionnalités et aux images. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classUtilisateur_aec06a6b8eb918284828f2e44c7b1f85d}\label{classUtilisateur_aec06a6b8eb918284828f2e44c7b1f85d} 
+\index{Utilisateur@{Utilisateur}!Utilisateur@{Utilisateur}}
+\index{Utilisateur@{Utilisateur}!Utilisateur@{Utilisateur}}
+\doxysubsubsection{\texorpdfstring{Utilisateur()}{Utilisateur()}}
+{\footnotesize\ttfamily Utilisateur\+::\+Utilisateur (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{code,  }\item[{Niveau\+Acces}]{niveau }\end{DoxyParamCaption})}
+
+
+
+Constructeur avec paramètres. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em code} & Code d\textquotesingle{}identification de l\textquotesingle{}utilisateur. \\
+\hline
+{\em niveau} & Niveau d\textquotesingle{}accès attribué à l\textquotesingle{}utilisateur. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classUtilisateur_a1c1dbed251892751fa2c235b0d361d5b}\label{classUtilisateur_a1c1dbed251892751fa2c235b0d361d5b} 
+\index{Utilisateur@{Utilisateur}!definirNiveau@{definirNiveau}}
+\index{definirNiveau@{definirNiveau}!Utilisateur@{Utilisateur}}
+\doxysubsubsection{\texorpdfstring{definirNiveau()}{definirNiveau()}}
+{\footnotesize\ttfamily void Utilisateur\+::definir\+Niveau (\begin{DoxyParamCaption}\item[{Niveau\+Acces}]{nouveau\+Niveau }\end{DoxyParamCaption})}
+
+
+
+Modifie le niveau d\textquotesingle{}accès de l\textquotesingle{}utilisateur. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nouveau\+Niveau} & Nouveau niveau d\textquotesingle{}accès. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classUtilisateur_aadb2073883a7e23aad7d2f7e30511361}\label{classUtilisateur_aadb2073883a7e23aad7d2f7e30511361} 
+\index{Utilisateur@{Utilisateur}!getCode@{getCode}}
+\index{getCode@{getCode}!Utilisateur@{Utilisateur}}
+\doxysubsubsection{\texorpdfstring{getCode()}{getCode()}}
+{\footnotesize\ttfamily std\+::string Utilisateur\+::get\+Code (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le code de l\textquotesingle{}utilisateur. 
+
+\begin{DoxyReturn}{Returns}
+Code d\textquotesingle{}identification. 
+\end{DoxyReturn}
+\Hypertarget{classUtilisateur_a3e93754980c7727debaf503c426a5ed2}\label{classUtilisateur_a3e93754980c7727debaf503c426a5ed2} 
+\index{Utilisateur@{Utilisateur}!getNiveau@{getNiveau}}
+\index{getNiveau@{getNiveau}!Utilisateur@{Utilisateur}}
+\doxysubsubsection{\texorpdfstring{getNiveau()}{getNiveau()}}
+{\footnotesize\ttfamily Niveau\+Acces Utilisateur\+::get\+Niveau (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retourne le niveau d\textquotesingle{}accès de l\textquotesingle{}utilisateur. 
+
+\begin{DoxyReturn}{Returns}
+Niveau d\textquotesingle{}accès actuel. 
+\end{DoxyReturn}
+\Hypertarget{classUtilisateur_afb0efd398fbea5131e6df69d2ae8eeaa}\label{classUtilisateur_afb0efd398fbea5131e6df69d2ae8eeaa} 
+\index{Utilisateur@{Utilisateur}!identifier@{identifier}}
+\index{identifier@{identifier}!Utilisateur@{Utilisateur}}
+\doxysubsubsection{\texorpdfstring{identifier()}{identifier()}}
+{\footnotesize\ttfamily bool Utilisateur\+::identifier (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{code\+Saisi }\end{DoxyParamCaption})}
+
+
+
+Identifie l\textquotesingle{}utilisateur à partir d\textquotesingle{}un code saisi. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em code\+Saisi} & Code fourni par l\textquotesingle{}utilisateur. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si l\textquotesingle{}identification réussit, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classUtilisateur_a7ad113a97f70b28df489b4a132cf85e2}\label{classUtilisateur_a7ad113a97f70b28df489b4a132cf85e2} 
+\index{Utilisateur@{Utilisateur}!peutConsulterImage@{peutConsulterImage}}
+\index{peutConsulterImage@{peutConsulterImage}!Utilisateur@{Utilisateur}}
+\doxysubsubsection{\texorpdfstring{peutConsulterImage()}{peutConsulterImage()}}
+{\footnotesize\ttfamily bool Utilisateur\+::peut\+Consulter\+Image (\begin{DoxyParamCaption}\item[{char}]{acces\+Image }\end{DoxyParamCaption}) const}
+
+
+
+Vérifie si l\textquotesingle{}utilisateur peut consulter une image. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em acces\+Image} & Droit d\textquotesingle{}accès de l\textquotesingle{}image (L ou R). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si l\textquotesingle{}accès est autorisé, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classUtilisateur_aee7a27a51457ed265349286bde1acb08}\label{classUtilisateur_aee7a27a51457ed265349286bde1acb08} 
+\index{Utilisateur@{Utilisateur}!verifierDroits@{verifierDroits}}
+\index{verifierDroits@{verifierDroits}!Utilisateur@{Utilisateur}}
+\doxysubsubsection{\texorpdfstring{verifierDroits()}{verifierDroits()}}
+{\footnotesize\ttfamily bool Utilisateur\+::verifier\+Droits (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{action }\end{DoxyParamCaption}) const}
+
+
+
+Vérifie les droits de l\textquotesingle{}utilisateur sur une action. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em action} & Nom de l\textquotesingle{}action demandée. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si l\textquotesingle{}utilisateur possède les droits nécessaires. 
+\end{DoxyReturn}
+\Hypertarget{classUtilisateur_a0acbcee6fa0b2358e13a0c0e0943e88a}\label{classUtilisateur_a0acbcee6fa0b2358e13a0c0e0943e88a} 
+\index{Utilisateur@{Utilisateur}!verifierFormatCode@{verifierFormatCode}}
+\index{verifierFormatCode@{verifierFormatCode}!Utilisateur@{Utilisateur}}
+\doxysubsubsection{\texorpdfstring{verifierFormatCode()}{verifierFormatCode()}}
+{\footnotesize\ttfamily bool Utilisateur\+::verifier\+Format\+Code (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{code }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Vérifie le format du code utilisateur. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em code} & Code à vérifier. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si le format est valide, false sinon. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/users/Utilisateur.\+h\item 
+src/users/Utilisateur.\+cpp\end{DoxyCompactItemize}

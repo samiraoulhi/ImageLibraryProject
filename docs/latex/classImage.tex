@@ -1,0 +1,218 @@
+\doxysection{Image Class Reference}
+\hypertarget{classImage}{}\label{classImage}\index{Image@{Image}}
+
+
+Représente le contenu binaire (pixels) d\textquotesingle{}une image, chargé et affiché via Open\+CV.  
+
+
+
+
+{\ttfamily \#include $<$Image.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classImage_a58edd1c45b4faeb5f789b0d036d02313}\label{classImage_a58edd1c45b4faeb5f789b0d036d02313} 
+{\bfseries Image} ()
+\begin{DoxyCompactList}\small\item\em Construit une \doxylink{classImage}{Image} vide, sans fichier associé. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classImage_a5e18c6379d79712c1cf516c081768268}{Image}} (const std\+::string \&chemin\+Fichier)
+\begin{DoxyCompactList}\small\item\em Construit une \doxylink{classImage}{Image} associée à un chemin de fichier, sans la charger. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classImage_ab5f101731c851ebd581d14963e811a27}{charger}} ()
+\begin{DoxyCompactList}\small\item\em Charge en mémoire le fichier dont le chemin a déjà été défini. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classImage_ae0e4223ba80d1636eba75e09032e3f1f}{charger}} (const std\+::string \&chemin\+Fichier)
+\begin{DoxyCompactList}\small\item\em Définit le chemin du fichier puis le charge en mémoire. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classImage_a6832fd9f1248a001f7cab972688c591d}{afficher}} (const std\+::string \&titre\+Fenetre="{}Image"{}) const
+\begin{DoxyCompactList}\small\item\em Affiche l\textquotesingle{}image dans une fenêtre Open\+CV (bloquant jusqu\textquotesingle{}à une touche). \end{DoxyCompactList}\item 
+const cv\+::\+Mat \& \mbox{\hyperlink{classImage_abbb3ce86d250c83237df88515054614b}{get\+Matrice}} () const
+\begin{DoxyCompactList}\small\item\em Accède à la matrice de pixels (lecture seule). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classImage_a1d0465dc6c6654900f4412e24907c18d}{set\+Matrice}} (const cv\+::\+Mat \&matrice)
+\begin{DoxyCompactList}\small\item\em Remplace la matrice de pixels (utile après un traitement \+: voir Traitement\+Image). \end{DoxyCompactList}\item 
+\Hypertarget{classImage_a8e1ef3460772d43fce96877771f5f383}\label{classImage_a8e1ef3460772d43fce96877771f5f383} 
+const std\+::string \& {\bfseries get\+Chemin\+Fichier} () const
+\begin{DoxyCompactList}\small\item\em Retourne le chemin du fichier associé à cette image. \end{DoxyCompactList}\item 
+\Hypertarget{classImage_a108ba483538eec3fb147a815b9c3572d}\label{classImage_a108ba483538eec3fb147a815b9c3572d} 
+void {\bfseries set\+Chemin\+Fichier} (const std\+::string \&chemin\+Fichier)
+\begin{DoxyCompactList}\small\item\em Modifie le chemin du fichier associé (sans recharger automatiquement). \end{DoxyCompactList}\item 
+\Hypertarget{classImage_adf18f6823b1133d39a0471e57c2ca86a}\label{classImage_adf18f6823b1133d39a0471e57c2ca86a} 
+bool {\bfseries est\+Chargee} () const
+\begin{DoxyCompactList}\small\item\em Indique si une matrice de pixels valide est actuellement chargée. \end{DoxyCompactList}\item 
+\Hypertarget{classImage_a58edd1c45b4faeb5f789b0d036d02313}\label{classImage_a58edd1c45b4faeb5f789b0d036d02313} 
+{\bfseries Image} ()
+\begin{DoxyCompactList}\small\item\em Constructeur par défaut. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classImage_ac147374f8c568bfa86e4d85438d439ca}{Image}} (const std\+::string \&chemin)
+\begin{DoxyCompactList}\small\item\em Construit une image à partir du chemin d\textquotesingle{}un fichier. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classImage_ab5f101731c851ebd581d14963e811a27}{charger}} ()
+\begin{DoxyCompactList}\small\item\em Charge l\textquotesingle{}image depuis le fichier indiqué. \end{DoxyCompactList}\item 
+\Hypertarget{classImage_a5054efd59e01ba1de7ebd88bdc46a65f}\label{classImage_a5054efd59e01ba1de7ebd88bdc46a65f} 
+void {\bfseries afficher} () const
+\begin{DoxyCompactList}\small\item\em Affiche l\textquotesingle{}image dans une fenêtre Open\+CV. \end{DoxyCompactList}\item 
+const cv\+::\+Mat \& \mbox{\hyperlink{classImage_abbb3ce86d250c83237df88515054614b}{get\+Matrice}} () const
+\begin{DoxyCompactList}\small\item\em Accède à la matrice contenant les données de l\textquotesingle{}image. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classImage_adf18f6823b1133d39a0471e57c2ca86a}{est\+Chargee}} () const
+\begin{DoxyCompactList}\small\item\em Vérifie si l\textquotesingle{}image a été correctement chargée. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Représente le contenu binaire (pixels) d\textquotesingle{}une image, chargé et affiché via Open\+CV. 
+
+Représente une image et permet de la charger et de l\textquotesingle{}afficher.
+
+Cette classe ne gère que le "{}contenu"{} de l\textquotesingle{}image (cf. cahier des charges, §1.1.\+1.\+a). Les caractéristiques descriptives (titre, coût, accès, ...) sont portées séparément par la classe \doxylink{classDescripteurImage}{Descripteur\+Image}, qui référence une \doxylink{classImage}{Image} via son chemin\+Fichier.
+
+Cette classe utilise Open\+CV pour lire une image depuis un fichier, stocker ses données dans une matrice et afficher son contenu. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classImage_a5e18c6379d79712c1cf516c081768268}\label{classImage_a5e18c6379d79712c1cf516c081768268} 
+\index{Image@{Image}!Image@{Image}}
+\index{Image@{Image}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{Image()}{Image()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Image\+::\+Image (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{chemin\+Fichier }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Construit une \doxylink{classImage}{Image} associée à un chemin de fichier, sans la charger. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em chemin\+Fichier} & Chemin (relatif ou absolu) du fichier image sur le disque. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classImage_ac147374f8c568bfa86e4d85438d439ca}\label{classImage_ac147374f8c568bfa86e4d85438d439ca} 
+\index{Image@{Image}!Image@{Image}}
+\index{Image@{Image}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{Image()}{Image()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Image\+::\+Image (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{chemin }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Construit une image à partir du chemin d\textquotesingle{}un fichier. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em chemin} & Chemin du fichier image. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classImage_a6832fd9f1248a001f7cab972688c591d}\label{classImage_a6832fd9f1248a001f7cab972688c591d} 
+\index{Image@{Image}!afficher@{afficher}}
+\index{afficher@{afficher}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{afficher()}{afficher()}}
+{\footnotesize\ttfamily void Image\+::afficher (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{titre\+Fenetre = {\ttfamily "{}Image"{}} }\end{DoxyParamCaption}) const}
+
+
+
+Affiche l\textquotesingle{}image dans une fenêtre Open\+CV (bloquant jusqu\textquotesingle{}à une touche). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em titre\+Fenetre} & Titre de la fenêtre d\textquotesingle{}affichage. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classImage_ab5f101731c851ebd581d14963e811a27}\label{classImage_ab5f101731c851ebd581d14963e811a27} 
+\index{Image@{Image}!charger@{charger}}
+\index{charger@{charger}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{charger()}{charger()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily bool Image\+::charger (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Charge en mémoire le fichier dont le chemin a déjà été défini. 
+
+\begin{DoxyReturn}{Returns}
+true si le chargement a réussi, false sinon (chemin vide ou fichier illisible). 
+\end{DoxyReturn}
+\Hypertarget{classImage_ab5f101731c851ebd581d14963e811a27}\label{classImage_ab5f101731c851ebd581d14963e811a27} 
+\index{Image@{Image}!charger@{charger}}
+\index{charger@{charger}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{charger()}{charger()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily bool Image\+::charger (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Charge l\textquotesingle{}image depuis le fichier indiqué. 
+
+\begin{DoxyReturn}{Returns}
+true si le chargement réussit, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classImage_ae0e4223ba80d1636eba75e09032e3f1f}\label{classImage_ae0e4223ba80d1636eba75e09032e3f1f} 
+\index{Image@{Image}!charger@{charger}}
+\index{charger@{charger}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{charger()}{charger()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily bool Image\+::charger (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{chemin\+Fichier }\end{DoxyParamCaption})}
+
+
+
+Définit le chemin du fichier puis le charge en mémoire. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em chemin\+Fichier} & Chemin du fichier image à charger. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si le chargement a réussi, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classImage_adf18f6823b1133d39a0471e57c2ca86a}\label{classImage_adf18f6823b1133d39a0471e57c2ca86a} 
+\index{Image@{Image}!estChargee@{estChargee}}
+\index{estChargee@{estChargee}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{estChargee()}{estChargee()}}
+{\footnotesize\ttfamily bool Image\+::est\+Chargee (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Vérifie si l\textquotesingle{}image a été correctement chargée. 
+
+\begin{DoxyReturn}{Returns}
+true si la matrice contient une image, false sinon. 
+\end{DoxyReturn}
+\Hypertarget{classImage_abbb3ce86d250c83237df88515054614b}\label{classImage_abbb3ce86d250c83237df88515054614b} 
+\index{Image@{Image}!getMatrice@{getMatrice}}
+\index{getMatrice@{getMatrice}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{getMatrice()}{getMatrice()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily const cv\+::\+Mat \& Image\+::get\+Matrice (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Accède à la matrice de pixels (lecture seule). 
+
+\begin{DoxyReturn}{Returns}
+Référence constante vers la cv\+::\+Mat interne. 
+\end{DoxyReturn}
+\Hypertarget{classImage_abbb3ce86d250c83237df88515054614b}\label{classImage_abbb3ce86d250c83237df88515054614b} 
+\index{Image@{Image}!getMatrice@{getMatrice}}
+\index{getMatrice@{getMatrice}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{getMatrice()}{getMatrice()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily const cv\+::\+Mat \& Image\+::get\+Matrice (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Accède à la matrice contenant les données de l\textquotesingle{}image. 
+
+\begin{DoxyReturn}{Returns}
+Référence constante vers la matrice Open\+CV. 
+\end{DoxyReturn}
+\Hypertarget{classImage_a1d0465dc6c6654900f4412e24907c18d}\label{classImage_a1d0465dc6c6654900f4412e24907c18d} 
+\index{Image@{Image}!setMatrice@{setMatrice}}
+\index{setMatrice@{setMatrice}!Image@{Image}}
+\doxysubsubsection{\texorpdfstring{setMatrice()}{setMatrice()}}
+{\footnotesize\ttfamily void Image\+::set\+Matrice (\begin{DoxyParamCaption}\item[{const cv\+::\+Mat \&}]{matrice }\end{DoxyParamCaption})}
+
+
+
+Remplace la matrice de pixels (utile après un traitement \+: voir Traitement\+Image). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em matrice} & Nouvelle matrice de pixels. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+class image/Image.\+h\item 
+include/library/Image.\+h\item 
+class image/Image.\+cpp\item 
+src/library/Image.\+cpp\end{DoxyCompactItemize}

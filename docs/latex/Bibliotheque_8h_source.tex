@@ -1,0 +1,60 @@
+\doxysection{Bibliotheque.\+h}
+\hypertarget{Bibliotheque_8h_source}{}\label{Bibliotheque_8h_source}\index{include/library/Bibliotheque.h@{include/library/Bibliotheque.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ BIBLIOTHEQUE\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ BIBLIOTHEQUE\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}users/Utilisateur.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}Noeud.h"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classBibliotheque}{Bibliotheque}}\ \{}
+\DoxyCodeLine{00018\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classNoeud}{Noeud}}*\ tete;\ }
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{classBibliotheque_a2b1ff298331a04c425926881e5f5ea49}{Bibliotheque}}();}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00032\ \ \ \ \ \mbox{\hyperlink{classBibliotheque_a2eef97e81c97147428f6676b16bf384e}{\string~Bibliotheque}}();}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00039\ \ \ \ \ std::vector<DescripteurImage>\ \mbox{\hyperlink{classBibliotheque_a8a91e2c9fdc5edb4b6f00ba6ebb4fef7}{consulterImages}}(}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classUtilisateur}{Utilisateur}}\&\ utilisateur}
+\DoxyCodeLine{00041\ \ \ \ \ )\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{comment}{//\ Interdire\ la\ copie\ superficielle\ de\ la\ liste}}
+\DoxyCodeLine{00044\ \ \ \ \ \mbox{\hyperlink{classBibliotheque_a2b1ff298331a04c425926881e5f5ea49}{Bibliotheque}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classBibliotheque}{Bibliotheque}}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00045\ \ \ \ \ \mbox{\hyperlink{classBibliotheque}{Bibliotheque}}\&\ operator=(\textcolor{keyword}{const}\ \mbox{\hyperlink{classBibliotheque}{Bibliotheque}}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classBibliotheque_a35663af808693aa641af3e6388a7670b}{ajouterImage}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classDescripteurImage}{DescripteurImage}}\&\ descripteur);}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00059\ \ \ \ \ \mbox{\hyperlink{classNoeud}{Noeud}}*\ \mbox{\hyperlink{classBibliotheque_af5c8f9a97572c1170867347fa1db2d39}{rechercherImage}}(\textcolor{keywordtype}{int}\ numero)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classBibliotheque_a3f362b0f46834a882ffa82b07820b8c6}{supprimerImage}}(\textcolor{keywordtype}{int}\ numero);}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00077\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classBibliotheque_ad61a49d40cce4a4103e8bfa19fea3fe5}{modifierImage}}(}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ numero,}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ nouveauTitre,}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ nouveauCout,}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{char}\ nouvelAcces,}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ nouvelleCaracteristique}
+\DoxyCodeLine{00083\ \ \ \ \ );}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classBibliotheque_a7d98d3a25a33055164a8a10b15cf20c0}{trierParCout}}();}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00096\ \ \ \ \ std::vector<DescripteurImage>\ \mbox{\hyperlink{classBibliotheque_ad2b7545048daa1c5e9ead5cb7a6dbc99}{filtrerParCout}}(}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ minimum,}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ maximum}
+\DoxyCodeLine{00099\ \ \ \ \ )\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classBibliotheque_a3c44ff68ecb7ac1fdc63cdcc6dbdb76c}{sauvegarder}}(\textcolor{keyword}{const}\ std::string\&\ nomFichier)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00113\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classBibliotheque_a0b65e04ecc5047a34982ac6c54b931ef}{charger}}(\textcolor{keyword}{const}\ std::string\&\ nomFichier);}
+\DoxyCodeLine{00114\ }
+\DoxyCodeLine{00119\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classBibliotheque_a1683c5b59eafc5dcce207d9bf73e9799}{nombreImages}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00120\ \};}
+\DoxyCodeLine{00121\ }
+\DoxyCodeLine{00122\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

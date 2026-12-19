@@ -1,0 +1,3 @@
+ESA;Mars;2;15;R;Planete;data/images/fruits.jpg
+NASA;Terre;1;8;L;Satellite;data/images/baboon.jpg
+CNES;Observation;3;5;L;Espace;data/images/airplane.jpg
